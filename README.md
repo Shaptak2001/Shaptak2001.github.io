@@ -1,6 +1,6 @@
 # Shaptak Saha — Developer Portfolio
 
-A fast, responsive, zero-dependency personal portfolio website built for **GitHub Pages** (`https://shaptak2001.github.io/cv`).
+A fast, responsive, zero-dependency personal portfolio website built for **GitHub Pages** (`https://shaptak2001.github.io`).
 
 ## Features
 - **Dark & Light Mode Toggle** (saved in browser localStorage)
@@ -14,7 +14,7 @@ A fast, responsive, zero-dependency personal portfolio website built for **GitHu
    `cv`
 2. Upload `index.html`, `styles.css`, `script.js`, and your `Shaptak_Saha_CV.pdf` to the root of the repository.
 3. Go to **Settings → Pages**, set **Source** to `Deploy from a branch`, choose `main` / `/ (root)`, and click **Save**.
-4. In 1–2 minutes, your portfolio will be live at **https://shaptak2001.github.io/cv**.
+4. In 1–2 minutes, your portfolio will be live at **https://shaptak2001.github.io**.
 
 ## Quick Customizations
 - **Project Repo Links:** In `index.html`, replace the `https://github.com/Shaptak2001` links on each project card with the direct repository URLs.
